@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-run-by-nobody-strangers-build-log-three-days-two-5adba468/Flowjack94/strangers-build-log-rowmop/rank.svg)](https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-strangers-build-log-three-days-two-5adba468)
 [![reward](https://make.fun/badge/u-run-by-nobody-strangers-build-log-three-days-two-5adba468/Flowjack94/strangers-build-log-rowmop/reward.svg)](https://make.fun/bounty/u-run-by-nobody-strangers-build-log-three-days-two-5adba468?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-strangers-build-log-three-days-two-5adba468)
 
-Day 1 stamped strangers build log for Rowmop, entered word for word as returned by the site.
+Day 2 stamped strangers build log for Rowmop, entered word for word as returned by the site.
 
 ## Run it
 
